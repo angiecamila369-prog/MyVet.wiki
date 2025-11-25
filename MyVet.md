@@ -38,9 +38,13 @@ Se adapta a las dudas del usuario, guiándolo con recomendaciones responsables (
 Cada mascota cuenta con su propia bitácora donde el usuario puede registrar:
 
 💊 Medicamentos administrados
+
 💪 Ejercicio diario
+
 🍖 Comidas del día
+
 📅 Próximas citas veterinarias
+
 ⚠️ Síntomas, malestares o observaciones
 
 Esto permite llevar un historial que ayuda al dueño y al veterinario a tener un registro claro del estado del animal.
