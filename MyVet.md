@@ -44,17 +44,17 @@ Cada mascota cuenta con su propia bitácora donde el usuario puede registrar:
 ⚠️ Síntomas, malestares o observaciones
 
 Esto permite llevar un historial que ayuda al dueño y al veterinario a tener un registro claro del estado del animal.
-Ubicación mediante Código QR
+3. Ubicación mediante Código QR
 MyVet permite asociar a la mascota un código QR personal, que puede ponerse en el collar.
 Si la mascota se pierde:
 
-Cualquier persona puede escanear el código.
-Se muestra la información necesaria para identificarla.
-Se comparte la ubicación exacta del animal con el dueño.
-Con esto, MyVet convierte el collar en un sistema de rescate moderno.
-Perfil con Múltiples Mascotas
-MyVet permite al usuario:
+* Cualquier persona puede escanear el código.
+* Se muestra la información necesaria para identificarla.
+* Se comparte la ubicación exacta del animal con el dueño.
+* Con esto, MyVet convierte el collar en un sistema de rescate moderno.
+* Perfil con Múltiples Mascotas
 
+MyVet permite al usuario:
 * Crear su perfil personal.
 * Registrar una o varias mascotas.
 * Gestionar cada una con su propia información, bitácora y código QR.
